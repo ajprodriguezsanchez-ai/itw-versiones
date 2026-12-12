@@ -1,7 +1,7 @@
 {
- "version": "0.5.0",
- "notes": "Repaso general: aspecto más limpio (ventanas esmeriladas, menús, casillas y barras propias, tarjetas y fichas renovadas, fichas con iniciales cuando no tienen foto), buscador nuevo con resaltado y flechas (Ctrl+K o Ctrl+F), Ctrl+1…5 para cambiar de pestaña, lista de atajos en Ajustes y varios arreglos.",
+ "version": "0.5.1",
+ "notes": "Parche del tablón: el hilo con nudo ya no cae sin fin, el texto de los folios recortados se acomoda al trozo que queda, botón «Avanzado» para dibujar y escribir sobre el tablón (apagado de serie), texto escrito a mano con 7 letras manuscritas, y se nota mejor si los hilos sueltos están activados.",
  "file": "iTW.exe",
- "size": 89119257,
- "sha256": "2c7f574a2c03a92a52bd7b937351bce8c6677a482d2b1be980ff4c89e98bb80a"
+ "size": 89319346,
+ "sha256": "4d107e10cc77c7a2059eb63d7bc8dd001c5fbafe82e6fabf0fb043c97fbb7025"
 }
