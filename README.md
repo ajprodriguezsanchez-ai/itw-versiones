@@ -1,6 +1,6 @@
 # iTW
 
-Última versión: **0.3.5**
+Última versión: **0.3.6**
 
 [Descargar iTW.exe](https://github.com/ajprodriguezsanchez-ai/itw-versiones/raw/main/iTW.exe)
 

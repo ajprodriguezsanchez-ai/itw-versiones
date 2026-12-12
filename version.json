@@ -1,7 +1,7 @@
 {
- "version": "0.3.5",
- "notes": "La descarga de las actualizaciones ahora enseña una barra con el porcentaje, los MB y el tiempo que queda (lo verás a partir de la próxima actualización).",
+ "version": "0.3.6",
+ "notes": "Colores: cada hilo de la crónica y cada hilo del tablón tienen su paleta. Las notas del tablón tienen un circulito para cambiar de color. En todas las paletas hay un último círculo de arcoíris para elegir cualquier color con un mapa y una barra. El color de acento de Ajustes también admite \"Otro…\".\nDesliza dos dedos a los lados en el trackpad para pasar de pestaña, en pantalla normal y en pantalla completa.\nMientras escribes: selecciona un trozo (o ponte en un párrafo), pulsa el reloj y elige solo en qué punto de la crónica va. El título lo pones después.",
  "file": "iTW.exe",
- "size": 89098865,
- "sha256": "420558f06ad3abbe0f9825dd8dce76dccbee22b13fe1dba5b8535e8ed63e35ec"
+ "size": 89102229,
+ "sha256": "e3f6db002856797d4b247d742660532b3853267cece1d407c78bdedc881f27b6"
 }
