@@ -1,7 +1,7 @@
 {
- "version": "0.4.1",
- "notes": "Fotos: ponlas en el tablón (arrastrándolas, pegándolas o con el botón Fotos…), con pie de foto y recortables; cada ficha puede tener foto principal y una colección; cada escena una imagen que sale en su tarjeta; y tu libro una portada en la estantería.",
+ "version": "0.5.0",
+ "notes": "Repaso general: aspecto más limpio (ventanas esmeriladas, menús, casillas y barras propias, tarjetas y fichas renovadas, fichas con iniciales cuando no tienen foto), buscador nuevo con resaltado y flechas (Ctrl+K o Ctrl+F), Ctrl+1…5 para cambiar de pestaña, lista de atajos en Ajustes y varios arreglos.",
  "file": "iTW.exe",
- "size": 89119144,
- "sha256": "aad2f11b5e3e09ecb82e301357c2b1d0d8f1e5c394a5986eaa2b276f2985bf8a"
+ "size": 89119257,
+ "sha256": "2c7f574a2c03a92a52bd7b937351bce8c6677a482d2b1be980ff4c89e98bb80a"
 }
