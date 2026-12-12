@@ -1,7 +1,7 @@
 {
- "version": "0.3.3",
- "notes": "Ahora todo se mueve con animación: al cambiar de pestaña la página se desliza, al abrir un libro la estantería se aleja, las ventanas y los menús aparecen y se van suaves, y los selectores tienen una pastilla que se desliza.\nNuevo en Ajustes › Animaciones: «Completas» o «Solo fundido». Con «Solo fundido» nada se mueve, pero todo se funde: nunca hay cortes.\nMás seguro: la actualización solo se instala si el archivo descargado es exactamente el publicado.",
+ "version": "0.3.4",
+ "notes": "Tablón: el largo del hilo depende de la distancia, así que al acercar las tarjetas cuelga menos. Al tensarlo o destensarlo, se mueve poco a poco.\nPantalla completa en todas las pestañas: en Tarjetas, Crónica, Fichas y Tablón deja solo esa pestaña a toda pantalla. Lleva el ratón arriba para ver las pestañas; Esc para salir.\nCrónica: si tienes varios hilos, la vista Línea los dibuja como líneas paralelas. Un hilo puede nacer de un suceso (bifurcar) y unirse a otro más adelante; un suceso también puede pertenecer a dos líneas a la vez. Todo está en el botón de líneas de cada suceso.\nCrónica: nuevo botón para añadir un suceso justo antes de otro.\nArreglado: Esc ya cierra Ajustes.",
  "file": "iTW.exe",
- "size": 89096494,
- "sha256": "2db798b65d4745d2c0b5171c46e370ca09d05618e970e76be07bb77a59d18d71"
+ "size": 89098133,
+ "sha256": "152d6a5ca15b162b81565325679da88b987cba39c7adeb711ee0049041c0097b"
 }
