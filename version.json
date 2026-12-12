@@ -1,0 +1,7 @@
+{
+ "version": "0.3.2",
+ "notes": "iTW se actualiza solo: cuando haya una versión nueva te lo dirá al abrir. También puedes mirarlo en Ajustes > Versión.\nArreglado: en la crónica, «Por la noche:» y frases así ya se reconocen como el cuándo.",
+ "file": "iTW.exe",
+ "size": 89091181,
+ "sha256": "b70bc54f414a4852d725f5c48ddaf0f9c15d2294053b3d607a0d85344a507f38"
+}
