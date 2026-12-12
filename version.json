@@ -1,7 +1,7 @@
 {
- "version": "0.3.6",
- "notes": "Colores: cada hilo de la crónica y cada hilo del tablón tienen su paleta. Las notas del tablón tienen un circulito para cambiar de color. En todas las paletas hay un último círculo de arcoíris para elegir cualquier color con un mapa y una barra. El color de acento de Ajustes también admite \"Otro…\".\nDesliza dos dedos a los lados en el trackpad para pasar de pestaña, en pantalla normal y en pantalla completa.\nMientras escribes: selecciona un trozo (o ponte en un párrafo), pulsa el reloj y elige solo en qué punto de la crónica va. El título lo pones después.",
+ "version": "0.3.7",
+ "notes": "Tablón: el hilo ya cuelga lo justo también cuando es muy largo (antes se estiraba de más).\nArreglado: la barra de formato ya no se queda encima de la ventana «¿Dónde va en la crónica?».",
  "file": "iTW.exe",
- "size": 89102229,
- "sha256": "e3f6db002856797d4b247d742660532b3853267cece1d407c78bdedc881f27b6"
+ "size": 89104456,
+ "sha256": "6b2aba325f806f8f4490704eb809a4e96326d370ccaac716dda8a895ff8e72ea"
 }
