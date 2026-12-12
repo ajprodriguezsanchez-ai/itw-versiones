@@ -1,7 +1,7 @@
 {
- "version": "0.4.0",
- "notes": "Tablón nuevo: escribe y dibuja con tiza o rotulador del color que quieras (con goma y Deshacer), texturas nuevas de corcho, pizarra y papel que ya no se repiten, folios en blanco o páginas del libro que puedes recortar con tijeras, y Control + dos dedos para cambiar de pestaña desde el tablón.",
+ "version": "0.4.1",
+ "notes": "Fotos: ponlas en el tablón (arrastrándolas, pegándolas o con el botón Fotos…), con pie de foto y recortables; cada ficha puede tener foto principal y una colección; cada escena una imagen que sale en su tarjeta; y tu libro una portada en la estantería.",
  "file": "iTW.exe",
- "size": 89114087,
- "sha256": "a86d20520368f315cd606f8c18182750167bb18ea29241131e21ece4ebb25566"
+ "size": 89119144,
+ "sha256": "aad2f11b5e3e09ecb82e301357c2b1d0d8f1e5c394a5986eaa2b276f2985bf8a"
 }
