@@ -1,7 +1,7 @@
 {
- "version": "0.3.7",
- "notes": "Tablón: el hilo ya cuelga lo justo también cuando es muy largo (antes se estiraba de más).\nArreglado: la barra de formato ya no se queda encima de la ventana «¿Dónde va en la crónica?».",
+ "version": "0.4.0",
+ "notes": "Tablón nuevo: escribe y dibuja con tiza o rotulador del color que quieras (con goma y Deshacer), texturas nuevas de corcho, pizarra y papel que ya no se repiten, folios en blanco o páginas del libro que puedes recortar con tijeras, y Control + dos dedos para cambiar de pestaña desde el tablón.",
  "file": "iTW.exe",
- "size": 89104456,
- "sha256": "6b2aba325f806f8f4490704eb809a4e96326d370ccaac716dda8a895ff8e72ea"
+ "size": 89114087,
+ "sha256": "a86d20520368f315cd606f8c18182750167bb18ea29241131e21ece4ebb25566"
 }
