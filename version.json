@@ -1,7 +1,7 @@
 {
- "version": "0.3.4",
- "notes": "Tablón: el largo del hilo depende de la distancia, así que al acercar las tarjetas cuelga menos. Al tensarlo o destensarlo, se mueve poco a poco.\nPantalla completa en todas las pestañas: en Tarjetas, Crónica, Fichas y Tablón deja solo esa pestaña a toda pantalla. Lleva el ratón arriba para ver las pestañas; Esc para salir.\nCrónica: si tienes varios hilos, la vista Línea los dibuja como líneas paralelas. Un hilo puede nacer de un suceso (bifurcar) y unirse a otro más adelante; un suceso también puede pertenecer a dos líneas a la vez. Todo está en el botón de líneas de cada suceso.\nCrónica: nuevo botón para añadir un suceso justo antes de otro.\nArreglado: Esc ya cierra Ajustes.",
+ "version": "0.3.5",
+ "notes": "La descarga de las actualizaciones ahora enseña una barra con el porcentaje, los MB y el tiempo que queda (lo verás a partir de la próxima actualización).",
  "file": "iTW.exe",
- "size": 89098133,
- "sha256": "152d6a5ca15b162b81565325679da88b987cba39c7adeb711ee0049041c0097b"
+ "size": 89098865,
+ "sha256": "420558f06ad3abbe0f9825dd8dce76dccbee22b13fe1dba5b8535e8ed63e35ec"
 }
