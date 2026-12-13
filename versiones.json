@@ -1,0 +1,113 @@
+[
+ {
+  "version": "0.6.0",
+  "date": "2026-12-13",
+  "notes": "Versión grande. Crónica: tipos de suceso con color, sucesos que duran varios días, actos plegables, avisos de incoherencias, vista de Lugares, panel lateral para editar, vista previa de escenas, ordenar y PDF bonito. Tablón: barra de dibujo arriba, pluma, boli y pincel con suavizado, colores favoritos, subrayador, formas al mantener quieto, goma parcial y tachar para borrar, lazo para mover, girar y copiar, deshacer y rehacer, puntero láser, cinta para tapar y exportar como imagen o PDF. Escribir: barra más limpia con lo básico y el resto en «Más…», buscar y reemplazar, letra, tamaño y color, interlineado y sangría, saltos de página, comentarios que aparecen al pasar el ratón, control de cambios con un color por persona, notas al pie abajo de cada página (también en Word), imágenes y tablas, palabras de la selección, corrector y vista de página. Además: el aviso de actualización sale en el centro y este registro de novedades.",
+  "sha": "6fec46bad700c01d1f0869263b2fcedbf3f06ca7"
+ },
+ {
+  "version": "0.5.1",
+  "date": "2026-12-12",
+  "notes": "Parche del tablón: el hilo con nudo ya no cae sin fin, el texto de los folios recortados se acomoda al trozo que queda, botón «Avanzado» para dibujar y escribir sobre el tablón (apagado de serie), texto escrito a mano con 7 letras manuscritas, y se nota mejor si los hilos sueltos están activados.",
+  "sha": "187b4eb64f1cad2c6d4c82686618efebb647e39c"
+ },
+ {
+  "version": "0.5.0",
+  "date": "2026-12-12",
+  "notes": "Repaso general: aspecto más limpio (ventanas esmeriladas, menús, casillas y barras propias, tarjetas y fichas renovadas, fichas con iniciales cuando no tienen foto), buscador nuevo con resaltado y flechas (Ctrl+K o Ctrl+F), Ctrl+1…5 para cambiar de pestaña, lista de atajos en Ajustes y varios arreglos.",
+  "sha": "0f49c27db1e6e4ca1ad6707ecac7655a07bf2593"
+ },
+ {
+  "version": "0.4.1",
+  "date": "2026-12-12",
+  "notes": "Fotos: ponlas en el tablón (arrastrándolas, pegándolas o con el botón Fotos…), con pie de foto y recortables; cada ficha puede tener foto principal y una colección; cada escena una imagen que sale en su tarjeta; y tu libro una portada en la estantería.",
+  "sha": "3843bb9aa0c2bcaad35f33c07ae60c91de1f6e12"
+ },
+ {
+  "version": "0.4.0",
+  "date": "2026-12-12",
+  "notes": "Tablón nuevo: escribe y dibuja con tiza o rotulador del color que quieras (con goma y Deshacer), texturas nuevas de corcho, pizarra y papel que ya no se repiten, folios en blanco o páginas del libro que puedes recortar con tijeras, y Control + dos dedos para cambiar de pestaña desde el tablón.",
+  "sha": "a1d93fe04f20ed3813cdb182e49fe247d4f14beb"
+ },
+ {
+  "version": "0.3.7",
+  "date": "2026-12-12",
+  "notes": "Tablón: el hilo ya cuelga lo justo también cuando es muy largo (antes se estiraba de más).\nArreglado: la barra de formato ya no se queda encima de la ventana «¿Dónde va en la crónica?».",
+  "sha": "6c2656ed892b2bb7e9c27b1c7499e01288267e67"
+ },
+ {
+  "version": "0.3.6",
+  "date": "2026-12-12",
+  "notes": "Colores: cada hilo de la crónica y cada hilo del tablón tienen su paleta. Las notas del tablón tienen un circulito para cambiar de color. En todas las paletas hay un último círculo de arcoíris para elegir cualquier color con un mapa y una barra. El color de acento de Ajustes también admite \"Otro…\".\nDesliza dos dedos a los lados en el trackpad para pasar de pestaña, en pantalla normal y en pantalla completa.\nMientras escribes: selecciona un trozo (o ponte en un párrafo), pulsa el reloj y elige solo en qué punto de la crónica va. El título lo pones después.",
+  "sha": "9bef54ba2146d3c502bbe8df0a37deff769c60a6"
+ },
+ {
+  "version": "0.3.5",
+  "date": "2026-12-12",
+  "notes": "La descarga de las actualizaciones ahora enseña una barra con el porcentaje, los MB y el tiempo que queda (lo verás a partir de la próxima actualización).",
+  "sha": "7d050bb5b1288e0580c6106ecdc327a85d77f32f"
+ },
+ {
+  "version": "0.3.4",
+  "date": "2026-12-12",
+  "notes": "Tablón: el largo del hilo depende de la distancia, así que al acercar las tarjetas cuelga menos. Al tensarlo o destensarlo, se mueve poco a poco.\nPantalla completa en todas las pestañas: en Tarjetas, Crónica, Fichas y Tablón deja solo esa pestaña a toda pantalla. Lleva el ratón arriba para ver las pestañas; Esc para salir.\nCrónica: si tienes varios hilos, la vista Línea los dibuja como líneas paralelas. Un hilo puede nacer de un suceso (bifurcar) y unirse a otro más adelante; un suceso también puede pertenecer a dos líneas a la vez. Todo está en el botón de líneas de cada suceso.\nCrónica: nuevo botón para añadir un suceso justo antes de otro.\nArreglado: Esc ya cierra Ajustes.",
+  "sha": "58928deba246ee1c8a4cf1f0fbfe60903e581481"
+ },
+ {
+  "version": "0.3.3",
+  "date": "2026-12-12",
+  "notes": "Ahora todo se mueve con animación: al cambiar de pestaña la página se desliza, al abrir un libro la estantería se aleja, las ventanas y los menús aparecen y se van suaves, y los selectores tienen una pastilla que se desliza.\nNuevo en Ajustes › Animaciones: «Completas» o «Solo fundido». Con «Solo fundido» nada se mueve, pero todo se funde: nunca hay cortes.\nMás seguro: la actualización solo se instala si el archivo descargado es exactamente el publicado.",
+  "sha": "71a6ee639c8b279ff7042360c0e22fb41fd697f6"
+ },
+ {
+  "version": "0.3.2",
+  "date": "2026-12-12",
+  "notes": "iTW se actualiza solo: cuando haya una versión nueva te lo dirá al abrir. También puedes mirarlo en Ajustes > Versión.\nArreglado: en la crónica, «Por la noche:» y frases así ya se reconocen como el cuándo.",
+  "sha": "8d7a34e5f999f332c26a47278f328cb9e05b3b10"
+ },
+ {
+  "version": "0.3.0.1",
+  "date": "2026-12-12",
+  "notes": "Tablón: hilos tensos o con caída, por delante o por detrás de las tarjetas, y hilos sueltos que cuelgan de un solo punto."
+ },
+ {
+  "version": "0.3.0",
+  "date": "2026-12-12",
+  "notes": "Aspecto nuevo: estantería de libros al empezar, pestañas arriba, barra lateral estrecha, colores de acento, animaciones más vivas y superficie del tablón a elegir (corcho, pizarra o papel)."
+ },
+ {
+  "version": "0.2.7",
+  "date": "2026-12-12",
+  "notes": "Tablón: los hilos rojos tienen peso, se pueden anudar y quedar sueltos."
+ },
+ {
+  "version": "0.2.6",
+  "date": "2026-12-12",
+  "notes": "Nueva pestaña Tablón: un corcho infinito con notas, fichas, escenas y sucesos unidos con hilos."
+ },
+ {
+  "version": "0.2.5",
+  "date": "2026-12-12",
+  "notes": "Crónica con hilos: varias líneas de tiempo a la vez, una por protagonista o perspectiva."
+ },
+ {
+  "version": "0.2.4",
+  "date": "2026-12-12",
+  "notes": "PDF con tamaños y estilos, libro para coser en casa, guiones automáticos, consejo del día y barra rápida de la crónica."
+ },
+ {
+  "version": "0.2.3",
+  "date": "2026-12-12",
+  "notes": "Modo limpio renovado y compartir proyectos con contraseña, de solo lectura o editables."
+ },
+ {
+  "version": "0.2.2",
+  "date": "2026-12-12",
+  "notes": "Modo limpio con luz de lámpara e icono propio para los archivos .itw, que van cifrados con tu llave."
+ },
+ {
+  "version": "0.2.1",
+  "date": "2026-12-12",
+  "notes": "Nace iTW (antes Tintero): letra a elegir, se abre donde lo dejaste y tus proyectos quedan en Documentos con copia en Word."
+ }
+]
