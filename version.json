@@ -1,7 +1,7 @@
 {
- "version": "0.5.1",
- "notes": "Parche del tablón: el hilo con nudo ya no cae sin fin, el texto de los folios recortados se acomoda al trozo que queda, botón «Avanzado» para dibujar y escribir sobre el tablón (apagado de serie), texto escrito a mano con 7 letras manuscritas, y se nota mejor si los hilos sueltos están activados.",
+ "version": "0.6.0",
+ "notes": "Versión grande. Crónica: tipos de suceso con color, sucesos que duran varios días, actos plegables, avisos de incoherencias, vista de Lugares, panel lateral para editar, vista previa de escenas, ordenar y PDF bonito. Tablón: barra de dibujo arriba, pluma, boli y pincel con suavizado, colores favoritos, subrayador, formas al mantener quieto, goma parcial y tachar para borrar, lazo para mover, girar y copiar, deshacer y rehacer, puntero láser, cinta para tapar y exportar como imagen o PDF. Escribir: barra más limpia con lo básico y el resto en «Más…», buscar y reemplazar, letra, tamaño y color, interlineado y sangría, saltos de página, comentarios que aparecen al pasar el ratón, control de cambios con un color por persona, notas al pie abajo de cada página (también en Word), imágenes y tablas, palabras de la selección, corrector y vista de página. Además: el aviso de actualización sale en el centro y este registro de novedades.",
  "file": "iTW.exe",
- "size": 89319346,
- "sha256": "4d107e10cc77c7a2059eb63d7bc8dd001c5fbafe82e6fabf0fb043c97fbb7025"
+ "size": 89349885,
+ "sha256": "bfbe042e3f30e04f9ba9d423c0dfdb7d57832be84f064ea1b7958cddb729035f"
 }
