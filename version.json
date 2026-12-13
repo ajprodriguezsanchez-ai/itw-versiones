@@ -1,7 +1,7 @@
 {
- "version": "0.6.0",
- "notes": "Versión grande. Crónica: tipos de suceso con color, sucesos que duran varios días, actos plegables, avisos de incoherencias, vista de Lugares, panel lateral para editar, vista previa de escenas, ordenar y PDF bonito. Tablón: barra de dibujo arriba, pluma, boli y pincel con suavizado, colores favoritos, subrayador, formas al mantener quieto, goma parcial y tachar para borrar, lazo para mover, girar y copiar, deshacer y rehacer, puntero láser, cinta para tapar y exportar como imagen o PDF. Escribir: barra más limpia con lo básico y el resto en «Más…», buscar y reemplazar, letra, tamaño y color, interlineado y sangría, saltos de página, comentarios que aparecen al pasar el ratón, control de cambios con un color por persona, notas al pie abajo de cada página (también en Word), imágenes y tablas, palabras de la selección, corrector y vista de página. Además: el aviso de actualización sale en el centro y este registro de novedades.",
+ "version": "0.6.1",
+ "notes": "Arreglos: un libro compartido ya no se puede ver ni editar sin la contraseña (la ventana no se cierra pulsando fuera ni con Esc, y «Cancelar» te devuelve a lo tuyo). Guardar en Word un solo documento o una carpeta ya respeta el control de cambios y las notas al pie. La barra de dibujo del tablón se centra en el corcho y no queda debajo del cajón. Tachar para borrar también funciona con un zigzag. El botón «Más…» ya no se queda marcado al activar el control de cambios.",
  "file": "iTW.exe",
- "size": 89349885,
- "sha256": "bfbe042e3f30e04f9ba9d423c0dfdb7d57832be84f064ea1b7958cddb729035f"
+ "size": 89353615,
+ "sha256": "4dd2bd1fb728674d48ad74334145d803ae010419633293d36c9fe7819c263dfc"
 }
